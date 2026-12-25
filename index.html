@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical Assistant study plan</title>
+<meta name="claude:search" content="A personal study timetable for the GSSSB Technical Assistant exam, with today's tasks to tick off, a 12-week topic roadmap, a weekly rhythm table and the exam pattern as bars. Open it each day to see what to study in the morning, in the evening and while exercising, and track progress and a streak. Dark plum layout. Also called a study tracker, revision planner or exam preparation schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--panel:#24162b;--panel2:#2d1d36;--line:#3d2b48;--ink:#fff;--mute:#cbbfd6;--dusk:#8f7aa8;--rose:#ff8fa3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.05;margin:0;color:var(--ink)}
+h1{font-weight:300;font-size:clamp(36px,5.5vw,52px)}
+h2{font-weight:300;font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+h3{font-weight:600;font-size:20px;margin-bottom:8px}
+p{margin:0}
+a{color:var(--rose)}
+.kick{color:var(--dusk);margin-bottom:10px}
+.lead{color:var(--mute);max-width:62ch;margin-top:12px;font-size:17px}
+header.band{padding-bottom:20px}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:0 0 4px;margin-top:22px}
+nav.scroll a{flex:none;color:var(--mute);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px}
+nav.scroll a:hover{color:var(--ink);border-color:var(--dusk)}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border-radius:18px;padding:clamp(18px,3vw,28px)}
+#main{padding-top:8px}
+.daynav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+button{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:8px 16px;cursor:pointer}
+button:hover{border-color:var(--dusk)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+#dname{font-size:clamp(30px,4.6vw,44px);font-weight:300}
+#dsub{color:var(--rose);margin-top:8px;font-weight:600}
+#note{margin-top:14px;background:var(--panel2);border-radius:12px;padding:12px 14px;color:var(--mute)}
+#tasks{list-style:none;margin:18px 0 0;padding:0}
+#tasks li{border-top:1px solid var(--line)}
+#tasks label{display:grid;grid-template-columns:28px 10.5em minmax(0,1fr);gap:4px 14px;align-items:start;padding:14px 2px;cursor:pointer;min-height:44px}
+#tasks input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--rose);cursor:pointer}
+.tm{color:var(--dusk);font-variant-numeric:tabular-nums}
+.tx b{display:block;font-weight:600}
+.tx span{display:block;color:var(--mute);font-size:15px}
+#tasks li.on .tx{opacity:.5}
+#tasks li.on .tx b{text-decoration:line-through}
+#empty{color:var(--mute);margin-top:18px}
+@media(max-width:560px){#tasks label{grid-template-columns:28px minmax(0,1fr)}.tm,.tx{grid-column:2}}
+.big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#sday{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;font-size:clamp(56px,8vw,84px);line-height:1}
+#sdaysub{color:var(--mute)}
+.meter{margin-top:22px}
+.row{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:15px;margin-bottom:6px}
+.row span:last-child{color:var(--ink);font-variant-numeric:tabular-nums}
+.bar{display:block;height:10px;background:var(--panel2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rose);border-radius:99px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:24px}
+.pair b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:28px}
+.pair span{color:var(--mute);font-size:14px}
+.exl{display:block;margin-top:24px;color:var(--mute);font-size:15px}
+input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:8px 12px;margin-top:6px;width:100%;max-width:260px;color-scheme:dark}
+#exn{margin-top:8px;font-weight:600;color:var(--rose)}
+.small{font-size:13px;color:var(--dusk);margin-top:18px}
+#weeks{display:grid;gap:8px;margin-top:22px}
+.wkrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 9em;gap:6px 18px;align-items:center;text-align:left;background:var(--panel);border:1px solid transparent;border-radius:14px;padding:14px 18px;width:100%}
+.wkrow.now{background:var(--panel2);border-color:var(--rose)}
+.wl{font-weight:600}
+.wl small,.wt small,.wp small{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.wkrow.now .wl{color:var(--rose)}
+.wt b{display:block;font-weight:600;font-size:17px}
+.wp small{text-align:right;margin-top:4px}
+@media(max-width:640px){.wkrow{grid-template-columns:minmax(0,1fr)}.wp small{text-align:left}}
+.sub{color:var(--mute);max-width:66ch}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dusk);font-weight:600;font-size:15px}
+td:first-child{font-weight:600}
+.alt{background:var(--panel)}
+.pat{display:grid;gap:12px;margin-top:22px;max-width:900px}
+.pr{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:14px;align-items:center}
+.pr .bar{height:14px}
+.pr .bar i.d{background:var(--dusk)}
+.pr b{font-variant-numeric:tabular-nums;text-align:right}
+@media(max-width:560px){.pr{grid-template-columns:minmax(0,1fr) 5em}.pr .bar{grid-column:1 / -1;grid-row:2}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.facts div{background:var(--panel);border-radius:14px;padding:16px}
+.facts b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:30px}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:22px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+ol,ul.res{margin:0;padding-left:1.3em}
+ol li,ul.res li{margin-bottom:10px;color:var(--mute)}
+ol li b,ul.res li b{color:var(--ink)}
+footer.band{color:var(--dusk);font-size:14px;padding-top:0}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dusk);font-weight:400}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <p class="kick">GSSSB Technical Assistant, Class-3 · Advt. 456/202627</p>
+    <h1>Your study plan</h1>
+    <p class="lead">About 20 hours a week around a full-time job: a morning block, an evening block, listening while you cycle, a test on Saturday and a full paper every Sunday.</p>
+    <nav class="scroll" aria-label="Sections">
+      <a href="#main">Today</a><a href="#road">12 weeks</a><a href="#rhythm">Weekly rhythm</a><a href="#pattern">Exam pattern</a><a href="#rules">Rules</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="band">
+  <div class="wrap grid">
+    <section class="card" aria-labelledby="dname">
+      <div class="daynav">
+        <button id="prev" type="button">Previous day</button>
+        <button id="tod" type="button">Today</button>
+        <button id="next" type="button">Next day</button>
+      </div>
+      <h2 id="dname">Loading…</h2>
+      <p id="dsub"></p>
+      <p id="note" hidden></p>
+      <ul id="tasks"></ul>
+      <p id="empty" hidden>Nothing planned for this day.</p>
+    </section>
+
+    <aside class="card" aria-label="Progress">
+      <div class="big"><span id="sday">0</span><span id="sdaysub">day of the plan</span></div>
+      <div class="meter">
+        <div class="row"><span id="wk-l">This week</span><span id="wk-n">0 of 0</span></div>
+        <span class="bar"><i id="wk-bar"></i></span>
+      </div>
+      <div class="meter">
+        <div class="row"><span>All tasks so far</span><span id="all-n">0 of 0</span></div>
+        <span class="bar"><i id="all-bar"></i></span>
+      </div>
+      <div class="pair">
+        <div><b id="streak">0</b><span>day streak of main blocks done</span></div>
+        <div><b id="wake">7:00</b><span>wake-up time on this day</span></div>
+      </div>
+      <label for="exam" class="exl">Exam date</label>
+      <input type="date" id="exam" min="2027-01-01" max="2027-12-31">
+      <p id="exn">Not announced yet. Add it here when GSSSB announces it.</p>
+      <p id="status" class="small">Progress is saved in this browser.</p>
+    </aside>
+  </div>
+</main>
+
+<section id="road" class="band">
+  <div class="wrap">
+    <h2>12 weeks of topics, then revision</h2>
+    <p class="sub">Each week has one Part B subject in the mornings and two quant and two reasoning topics in the evenings. Tap a week to open its first day.</p>
+    <div id="weeks"></div>
+  </div>
+</section>
+
+<section id="rhythm" class="band alt">
+  <div class="wrap">
+    <h2>Same rhythm every week</h2>
+    <p class="sub">Hardest work in the morning while your mind is fresh. Practice after work, listening while you cycle, and 15 minutes of revision before sleep.</p>
+    <table class="stack">
+      <thead><tr><th>Day</th><th>Morning block</th><th>Evening, 8:00 – 9:00 PM</th><th>Cycling, 9:15 – 10:15 PM</th></tr></thead>
+      <tbody>
+        <tr><td>Monday</td><td>Part B subject of the week</td><td>Reasoning topic 1</td><td>Current affairs</td></tr>
+        <tr><td>Tuesday</td><td>Part B subject of the week</td><td>Quant topic 1</td><td>Constitution</td></tr>
+        <tr><td>Wednesday</td><td>Part B subject of the week</td><td>Reasoning topic 2</td><td>Current affairs</td></tr>
+        <tr><td>Thursday</td><td>Part B subject of the week</td><td>Quant topic 2</td><td>Constitution</td></tr>
+        <tr><td>Friday</td><td>Part B subject of the week</td><td>Mixed practice from the week</td><td>Current affairs</td></tr>
+        <tr><td>Saturday</td><td>Revise the week, then half day at work</td><td>3:00 – 6:00 PM: Part B test, Gujarati and English, Part A test</td><td>Gujarat news of the week</td></tr>
+        <tr><td>Sunday</td><td>8:00 – 11:00 AM: full paper</td><td>Check mistakes, then 4:00 PM catch-up. Evening free</td><td>Rest, or ride without studying</td></tr>
+      </tbody>
+    </table>
+    <p class="sub" style="margin-top:16px">Weekdays also have 15 MCQs in your lunch break and a quick revision from 10:40 to 10:55 PM. Wake-up time moves earlier step by step: 7:00 until 1 Jan, 6:30 from 2 Jan, 6:00 from 9 Jan.</p>
+  </div>
+</section>
+
+<section id="pattern" class="band">
+  <div class="wrap">
+    <h2>Part B is more than half the marks</h2>
+    <p class="sub">One paper, 210 questions, 1 mark each. Spend most of your best hours on the technical part.</p>
+    <div class="pat">
+      <div class="pr"><span>Part B: technical subjects</span><span class="bar"><i style="width:100%"></i></span><b>120</b></div>
+      <div class="pr"><span>Reasoning and data interpretation</span><span class="bar"><i class="d" style="width:25%"></i></span><b>30</b></div>
+      <div class="pr"><span>Quantitative aptitude</span><span class="bar"><i class="d" style="width:25%"></i></span><b>30</b></div>
+      <div class="pr"><span>Constitution of India</span><span class="bar"><i class="d" style="width:8.33%"></i></span><b>10</b></div>
+      <div class="pr"><span>Current affairs</span><span class="bar"><i class="d" style="width:8.33%"></i></span><b>10</b></div>
+      <div class="pr"><span>Gujarati and English comprehension</span><span class="bar"><i class="d" style="width:8.33%"></i></span><b>10</b></div>
+    </div>
+    <div class="facts">
+      <div><b>3 hours</b><span>for all 210 questions</span></div>
+      <div><b>−¼</b><span>mark for each wrong answer</span></div>
+      <div><b>36 / 90</b><span>minimum in Part A (40%)</span></div>
+      <div><b>48 / 120</b><span>minimum in Part B (40%)</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="rules" class="band alt">
+  <div class="wrap">
+    <h2>Rules that keep the plan working</h2>
+    <div class="two">
+      <div>
+        <h3>Habits</h3>
+        <ol>
+          <li><b>Missed a block? Don't double up at night.</b> Move on. Sunday 4:00 PM is catch-up time.</li>
+          <li><b>Keep 7 hours of sleep.</b> Your brain stores what you studied while you sleep.</li>
+          <li><b>Keep a mistakes log.</b> Every wrong answer goes in, with the right answer and why. Re-read it every night.</li>
+          <li><b>Answer only when you can rule out two options.</b> With −¼ per wrong answer, pure guesses lose marks.</li>
+          <li><b>40% is only the minimum.</b> There are 25 posts, so aim well above it in both parts.</li>
+          <li><b>Keep cycling.</b> Exercise helps memory and sleep, and it gives you an hour of listening.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>What to study from</h3>
+        <ul class="res">
+          <li><b>Previous-year papers and answer keys:</b> <a href="https://gsssb.gujarat.gov.in">gsssb.gujarat.gov.in</a></li>
+          <li><b>Part B notes and MCQs:</b> <a href="https://www.geeksforgeeks.org">GeeksforGeeks</a> and <a href="https://nptel.ac.in">NPTEL</a> lectures</li>
+          <li><b>Reasoning and quant:</b> R.S. Aggarwal's reasoning and quantitative aptitude books</li>
+          <li><b>Constitution:</b> M. Laxmikanth's Indian Polity, or any Gujarati polity book for GSSSB exams</li>
+          <li><b>Current affairs:</b> a monthly Gujarati current-affairs magazine plus daily news</li>
+          <li><b>Official syllabus:</b> download the notification PDF and check these topics against it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Topics follow the syllabus list in summaries of the notification for Advt. 456/202627. The official PDF has the full topic list, and the exam date is not announced yet.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const mk=(y,m,d)=>new Date(y,m-1,d);
+const START=mk(2026,12,25), W1=mk(2026,12,28), REV=mk(2027,3,22), STEP1=mk(2027,1,2), STEP2=mk(2027,1,9);
+const add=(d,n)=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()+n);return x};
+const diff=(a,b)=>Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/864e5);
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=s=>{const p=s.split('-').map(Number);return mk(p[0],p[1],p[2])};
+const now=()=>{const n=new Date();return mk(n.getFullYear(),n.getMonth()+1,n.getDate())};
+const fmt=(d,o)=>d.toLocaleDateString('en-IN',o);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okDate=s=>typeof s==='string'&&/^\d{4}-\d\d-\d\d$/.test(s);
+
+const WEEKS=[
+{b:'Programming in C',d:['Data types, variables, operators and precedence','Control flow: if-else, switch, loops','Functions, recursion, storage classes','Arrays and strings','Pointers, structures and unions'],q:['Number system','Simplification and BODMAS'],r:['Number and letter series','Analogy and odd one out'],c:'Making of the Constitution, Preamble'},
+{b:'OOP, Java and Python',d:['OOP ideas: class, object, encapsulation, abstraction','Inheritance and polymorphism (overloading, overriding)','Java basics: JVM, data types, exceptions','Python basics: types, lists, dictionaries, loops, functions','File handling and exception handling'],q:['Percentages','Ratio and proportion'],r:['Coding-decoding','Blood relations'],c:'Salient features, Union and its territory, citizenship'},
+{b:'Data structures',d:['Arrays and stacks (infix to postfix)','Queues: circular, deque, priority queue','Linked lists: singly, doubly, circular','Trees: binary tree, BST, traversals','Graphs (BFS, DFS) and hashing'],q:['Averages','Ages and mixtures'],r:['Direction sense','Ranking and order'],c:'Fundamental Rights (Articles 12–35)'},
+{b:'Algorithms and operating systems',d:['Complexity (Big-O), linear and binary search','Sorting: bubble, selection, insertion, merge, quick','Greedy, divide and conquer, dynamic programming basics','OS: processes, threads, CPU scheduling','OS: memory, paging, virtual memory, deadlock, file systems'],q:['Profit, loss and discount','Partnership'],r:['Linear seating arrangement','Circular seating arrangement'],c:'Directive Principles and Fundamental Duties'},
+{b:'Databases I',d:['DBMS basics, three-schema architecture, data models','ER model: entities, attributes, relationships','Relational model, keys, integrity constraints','Normalization: 1NF, 2NF, 3NF, BCNF','SQL: DDL, DML, SELECT, WHERE, ORDER BY'],q:['Simple interest','Compound interest'],r:['Syllogism','Venn diagrams'],c:'President and Vice-President'},
+{b:'Databases II and data analytics',d:['SQL joins, GROUP BY, HAVING, subqueries, views','Transactions, ACID, concurrency, indexing','NoSQL, data warehouse, OLAP vs OLTP','Data analytics types and basic statistics','Big data (5 Vs), Hadoop, Spark, BI tools, Excel functions'],q:['Time and work','Pipes and cisterns'],r:['Puzzles','Inequalities'],c:'Prime Minister, Council of Ministers, Parliament basics'},
+{b:'Software engineering and app development',d:['SDLC models: waterfall, spiral, V-model, incremental','Agile, Scrum, DevOps, CI/CD, Git','Requirements, UML diagrams, design principles','Testing levels and types, software metrics','Web and mobile apps: HTML, CSS, JavaScript, client-server, REST APIs'],q:['Speed, time and distance','Trains, boats and streams'],r:['Calendar','Clock'],c:'Parliament: sessions, bills, budget'},
+{b:'Computer networks',d:['OSI and TCP/IP models, network devices','IPv4, IPv6, subnetting, CIDR','Protocols: TCP, UDP, HTTP(S), DNS, DHCP, FTP, SMTP','LAN, WAN, Ethernet, Wi-Fi, switching and routing','Topologies, 4G/5G basics, GSWAN'],q:['Mensuration: 2D shapes','Mensuration: 3D solids'],r:['Statements and conclusions','Assumptions, cause and effect'],c:'Supreme Court and High Courts'},
+{b:'Cyber and network security',d:['Threats: malware, phishing, ransomware, DoS/DDoS','Cryptography: symmetric, asymmetric, hashing, digital signatures, PKI','Firewalls, IDS/IPS, VPN, SSL/TLS','Authentication, MFA, access control, backups','Cyber laws: IT Act 2000, CERT-In, DPDP Act 2023'],q:['Algebra basics','Trigonometry: ratios and identities'],r:['Data interpretation: tables','Data interpretation: bar graphs'],c:'Governor, Chief Minister, State Legislature'},
+{b:'Data centre, cloud, hardware and licences',d:['Data centres: tiers, components, uptime, power and cooling','Virtualization and containers','Cloud: IaaS, PaaS, SaaS; public, private, hybrid; MeghRaj','Hardware: CPU, memory hierarchy, storage, I/O','Software licences: proprietary, open source, GPL, freeware, EULA'],q:['Heights and distances','Statistics: mean, median, mode'],r:['Data interpretation: pie charts','Data interpretation: line graphs and mixed'],c:'Panchayati Raj and municipalities (73rd and 74th amendments)'},
+{b:'e-Governance and IT initiatives',d:['e-Governance: G2C, G2B, G2G; NeGP; Digital India','Aadhaar, UPI, DigiLocker, UMANG, GeM, CSC, BharatNet','Gujarat: Digital Gujarat, eSarkar, GSWAN, GSDC, SWAGAT, iORA','Gujarat IT/ITeS and startup policies','Central schemes: NIC, IndiaAI Mission, Digital Public Infrastructure'],q:['Permutations and probability basics','Mixed quant practice'],r:['Data sufficiency','Non-verbal: mirror images, figure series'],c:'Election Commission, UPSC, CAG, Finance Commission'},
+{b:'Emerging technologies and ICT trends',d:['AI and machine learning: supervised, unsupervised, neural networks, generative AI','Blockchain and cryptocurrency basics','IoT, edge computing, 5G','Quantum computing, AR/VR, robotics, drones','Latest ICT news and trends'],q:['Mixed quant: arithmetic','Mixed quant: geometry and DI'],r:['Mixed reasoning: verbal','Mixed reasoning: puzzles and seating'],c:'Emergency provisions, amendments (Article 368), schedules'}
+];
+
+let done={}, exam='', db=null;
+try{done=JSON.parse(localStorage.getItem('tsp-done')||'{}')||{};exam=localStorage.getItem('tsp-exam')||''}catch(e){done={}}
+if(!okDate(exam))exam='';
+const saveLocal=()=>{try{localStorage.setItem('tsp-done',JSON.stringify(done));localStorage.setItem('tsp-exam',exam)}catch(e){}};
+const setStatus=t=>{$('status').textContent=t};
+
+const weekOf=d=>d<W1?0:1+Math.floor(diff(W1,d)/7);
+const wd=d=>(d.getDay()+6)%7;
+const wStart=w=>w===0?START:add(W1,7*(w-1));
+const wEnd=w=>w===0?add(START,2):add(wStart(w),6);
+function slot(d){
+  if(d<STEP1)return{m:'7:05 – 7:45 AM',wake:'7:00',sleep:'11:30 PM'};
+  if(d<STEP2)return{m:'6:40 – 7:45 AM',wake:'6:30',sleep:'11:15 PM'};
+  return{m:'6:15 – 7:45 AM',wake:'6:00',sleep:'11:00 PM'};
+}
+function revIdx(d){let n=0;for(let x=REV;x<d;x=add(x,1))if(wd(x)<5)n++;return n}
+
+function plan(d){
+  const key=ymd(d), s=slot(d), i=wd(d), w=weekOf(d);
+  if(d<START)return{sub:'Before the plan starts',items:[],note:'The plan starts on Friday 25 December, at night.'};
+  if(exam){
+    const e=parse(exam);
+    if(d>e)return{sub:'After the exam',items:[],note:'The exam date has passed. All the best for the result.'};
+    if(+d===+e)return{sub:'Exam day',items:[{k:'x',w:'Reporting time',t:'Exam day',h:'Reach the centre before reporting time with the printed call letter and an original photo ID. Late arrivals are not allowed in.'}]};
+  }
+  const L={k:'l',w:'Lunch break',t:'15 MCQs on the phone',h:'Questions on this morning\u2019s topic'};
+  const C=h=>({k:'c',w:'9:15 – 10:15 PM',t:'Cycling and listening',h});
+  const R={k:'r',w:'10:40 – 10:55 PM',t:'Quick revision',h:'Re-read today\u2019s notes and your mistakes log. Lights off by '+s.sleep+'.'};
+  const CA='Current affairs: this week\u2019s national and Gujarat news';
+  const sunday=pyq=>({items:[
+    {k:'k',w:'8:00 – 11:00 AM',t:pyq?'Previous-year GSSSB paper':'Full mock test',h:'210 questions in 3 hours, like the real exam. Mark only answers you are sure of.'},
+    {k:'a',w:'11:30 AM – 1:00 PM',t:'Check the paper',h:'Write every mistake in your mistakes log with the right answer and why.'},
+    {k:'u',w:'4:00 – 5:30 PM',t:'Catch-up',h:'Finish any task you missed this week, or revise your weakest topic.'}],
+    note:'Evening free. Rest is part of the plan.'});
+
+  if(key==='2026-12-25')return{sub:'Start-up days · tonight only',note:'Tonight is set-up. The morning block starts tomorrow at 7:00 AM.',items:[
+    {k:'s',w:'8:00 – 9:00 PM',t:'Set up',h:'Download the official notification and syllabus PDF from gsssb.gujarat.gov.in, and one previous-year GSSSB paper. Make three notebooks: Part B notes, Part A formulas, mistakes log.'},
+    C('Current affairs: December 2026 roundup'),
+    {k:'r',w:'10:40 – 10:55 PM',t:'Look ahead',h:'Read Week 1 in this plan. Set an alarm for 7:00 AM. Lights off by 11:30 PM.'}]};
+  if(key==='2026-12-26')return{sub:'Start-up days · first morning',note:'Wake-up time moves earlier step by step: 7:00 until 1 Jan, 6:30 from 2 Jan, 6:00 from 9 Jan.',items:[
+    {k:'m',w:s.m,t:'Part B: number systems',h:'Binary, octal and hexadecimal conversions; 1\u2019s and 2\u2019s complement. A quick win from ECE.'},
+    {k:'t',w:'3:00 – 4:00 PM',t:'Part A check-up',h:'30 reasoning and 30 quant questions from a previous-year paper, 60 minutes timed. Note which topics felt hard.'},
+    C(CA),R]};
+  if(key==='2026-12-27')return{sub:'Start-up days · your starting point',note:'Don\u2019t worry about today\u2019s score. It only shows where you start.',items:[
+    {k:'k',w:'8:00 – 11:00 AM',t:'First full paper',h:'A previous-year GSSSB paper, 3 hours, timed.'},
+    {k:'a',w:'11:30 AM – 1:00 PM',t:'Check it',h:'Mark your 5 weakest topics in the mistakes log.'},
+    {k:'u',w:'4:00 – 5:00 PM',t:'Get your material ready',h:'Notes or books for Week 1: C programming, number system, series.'}]};
+
+  let note='';
+  if(key==='2027-01-02')note='From today: wake at 6:30, sleep by 11:15.';
+  if(key==='2027-01-09')note='From today: wake at 6:00, sleep by 11:00. The full 1.5-hour morning block starts.';
+  if(key==='2027-01-14'||key==='2027-01-15')note='Uttarayan: do the morning block, then enjoy the festival. Skip the evening tasks without guilt.';
+  if(key==='2027-01-26')note='Republic Day: if you are off work, use the extra time for catch-up.';
+
+  if(w>12){
+    const t=WEEKS[revIdx(d)%12].b, sub='Revision phase · second pass and mock tests';
+    if(i===6){const o=sunday(false);return{sub,items:o.items,note:note||o.note}}
+    if(i===5)return{sub,note,items:[
+      {k:'m',w:s.m,t:'Second pass: '+t,h:'Re-read your notes, redo the questions in your mistakes log, then 30 MCQs.'},
+      {k:'t',w:'3:00 – 6:00 PM',t:'Full mock test',h:'210 questions in 3 hours, then a quick check of the answers.'},
+      C('Gujarat current affairs: weekly roundup'),R]};
+    const ev=[['Reasoning sectional test','30 questions in 25 minutes, then check every mistake'],['Quant sectional test','30 questions in 30 minutes, then check every mistake']][i%2];
+    return{sub,note,items:[
+      {k:'m',w:s.m,t:'Second pass: '+t,h:'Re-read your notes, redo the questions in your mistakes log, then 30 MCQs.'},L,
+      i===4?{k:'e',w:'8:00 – 9:00 PM',t:'Constitution and current affairs',h:'50 MCQs, then fix weak spots'}:{k:'e',w:'8:00 – 9:00 PM',t:ev[0],h:ev[1]},
+      C(i===1||i===3?'Constitution: revise your weakest chapter':CA),R]};
+  }
+
+  const W=WEEKS[w-1], sub='Week '+w+' of 12 · '+W.b;
+  if(i===6){const o=sunday(w<=4);return{sub,items:o.items,note:note||o.note}}
+  if(i===5)return{sub,note,items:[
+    {k:'m',w:s.m,t:'Part B: revise '+W.b,h:'Re-read the week\u2019s notes and finish anything left.'},
+    {k:'t',w:'3:00 – 4:00 PM',t:'Weekly Part B test',h:'30 MCQs on '+W.b+', then check every wrong answer.'},
+    {k:'g',w:'4:00 – 5:30 PM',t:'Gujarati and English',h:'One Gujarati and one English passage, plus grammar: synonyms, idioms, spotting errors.'},
+    {k:'p',w:'5:30 – 6:00 PM',t:'Weekly Part A test',h:'20 questions from this week\u2019s reasoning and quant.'},
+    C('Gujarat current affairs: weekly roundup'),R]};
+  const ev=[['Reasoning: '+W.r[0],'Learn the method, then 25 practice questions'],['Quant: '+W.q[0],'Formulas in your Part A notebook, then 25 practice questions'],['Reasoning: '+W.r[1],'Learn the method, then 25 practice questions'],['Quant: '+W.q[1],'Formulas in your Part A notebook, then 25 practice questions'],['Mixed practice','20 reasoning and 20 quant questions from this week, timed']][i];
+  return{sub,note,items:[
+    {k:'m',w:s.m,t:'Part B: '+W.d[i],h:W.b+'. Make short notes as you go.'},L,
+    {k:'e',w:'8:00 – 9:00 PM',t:ev[0],h:ev[1]},
+    C(i===1||i===3?'Constitution: '+W.c:CA),R]};
+}
+
+function count(a,b){let ok=0,tot=0;for(let d=a;d<=b;d=add(d,1)){const its=plan(d).items,dd=done[ymd(d)]||{};tot+=its.length;ok+=its.filter(x=>dd[x.k]).length}return[ok,tot]}
+const pct=(a,b)=>b?Math.round(a*100/b):0;
+
+let view=now()<START?START:now();
+const hot=window.claude&&window.claude.hot;
+
+function renderDay(){
+  const p=plan(view), key=ymd(view), dd=done[key]||{};
+  $('dname').textContent=fmt(view,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  $('dsub').textContent=p.sub;
+  $('note').textContent=p.note||'';$('note').hidden=!p.note;
+  $('tasks').innerHTML=p.items.map((x,j)=>'<li class="'+(dd[x.k]?'on':'')+'"><label for="t'+j+'"><input type="checkbox" id="t'+j+'" data-k="'+esc(x.k)+'"'+(dd[x.k]?' checked':'')+'><span class="tm">'+esc(x.w)+'</span><span class="tx"><b>'+esc(x.t)+'</b><span>'+esc(x.h)+'</span></span></label></li>').join('');
+  $('empty').hidden=p.items.length>0;
+  $('prev').disabled=view<=START;
+  $('tod').disabled=+view===+(now()<START?START:now());
+}
+function syncChecks(){
+  const dd=done[ymd(view)]||{};
+  for(const el of $('tasks').querySelectorAll('input[data-k]')){el.checked=!!dd[el.dataset.k];el.closest('li').classList.toggle('on',el.checked)}
+}
+function renderStats(){
+  const t=now(), w=weekOf(view);
+  const dn=diff(START,view)+1;
+  $('sday').textContent=view<START?'0':String(dn);
+  $('sdaysub').textContent=view<START?'starts Friday 25 December':'day of the plan';
+  const ws=w>12?add(REV,7*Math.floor(diff(REV,view)/7)):wStart(w), we=w>12?add(ws,6):wEnd(w);
+  const [a,b]=count(ws,we);
+  $('wk-l').textContent=w===0?'Start-up days':w>12?'This revision week':'Week '+w+' of 12';
+  $('wk-n').textContent=a+' of '+b;$('wk-bar').style.width=pct(a,b)+'%';
+  const [c,e]=t<START?[0,0]:count(START,t);
+  $('all-n').textContent=c+' of '+e;$('all-bar').style.width=pct(c,e)+'%';
+  let s=0,d=t;
+  const main=x=>{const its=plan(x).items;return its.length&&(done[ymd(x)]||{})[its[0].k]};
+  if(!main(d))d=add(d,-1);
+  while(d>=START&&main(d)){s++;d=add(d,-1)}
+  $('streak').textContent=String(s);
+  $('wake').textContent=slot(view).wake;
+  if(exam){
+    const n=diff(t,parse(exam));
+    $('exn').textContent=n>1?n+' days to the exam':n===1?'The exam is tomorrow':n===0?'The exam is today. All the best!':'The exam was on '+fmt(parse(exam),{day:'numeric',month:'long'});
+  }else $('exn').textContent='Not announced yet. Add it here when GSSSB announces it.';
+}
+function renderWeeks(){
+  const cw=weekOf(now());
+  const rows=[];
+  for(let w=0;w<=12;w++){
+    const [a,b]=count(wStart(w),wEnd(w));
+    const W=WEEKS[w-1];
+    const dates=fmt(wStart(w),{day:'numeric',month:'short'})+' – '+fmt(wEnd(w),{day:'numeric',month:'short'});
+    rows.push('<button type="button" class="wkrow'+(w===cw?' now':'')+'" data-w="'+w+'"><span class="wl">'+(w===0?'Start-up':'Week '+w)+'<small>'+esc(dates)+'</small></span><span class="wt"><b>'+esc(w===0?'Set up, number systems, first full paper':W.b)+'</b><small>'+esc(w===0?'Tonight is set-up. Saturday is a Part A check-up, Sunday your first timed paper.':'Quant: '+W.q.join(', ')+' · Reasoning: '+W.r.join(', ')+' · Constitution: '+W.c)+'</small></span><span class="wp"><span class="bar"><i style="width:'+pct(a,b)+'%"></i></span><small>'+pct(a,b)+'% done</small></span></button>');
+  }
+  rows.push('<button type="button" class="wkrow'+(cw>12?' now':'')+'" data-w="13"><span class="wl">Revision<small>From '+esc(fmt(REV,{day:'numeric',month:'short'}))+'</small></span><span class="wt"><b>Second pass of every subject, two full mocks a week</b><small>Mornings revisit one week\u2019s subject at a time. Evenings are timed sectional tests. Runs until the exam.</small></span><span class="wp"><small>Until the exam</small></span></button>');
+  $('weeks').innerHTML=rows.join('');
+}
+function renderAll(){renderDay();renderStats();renderWeeks()}
+
+function go(d){view=d;renderDay();renderStats();hot&&hot.snapshot&&hot.snapshot(()=>({v:ymd(view)}))}
+$('prev').addEventListener('click',()=>{if(view>START)go(add(view,-1))});
+$('next').addEventListener('click',()=>go(add(view,1)));
+$('tod').addEventListener('click',()=>go(now()<START?START:now()));
+$('weeks').addEventListener('click',e=>{
+  const b=e.target.closest('.wkrow');if(!b)return;
+  const w=Number(b.dataset.w);
+  go(w>12?REV:wStart(w));
+  $('main').scrollIntoView();
+});
+
+const chain={};
+$('tasks').addEventListener('change',e=>{
+  const el=e.target;if(!el.dataset||!el.dataset.k)return;
+  const key=ymd(view), dd={...(done[key]||{})};
+  if(el.checked)dd[el.dataset.k]=true;else delete dd[el.dataset.k];
+  done[key]=dd;
+  el.closest('li').classList.toggle('on',el.checked);
+  saveLocal();renderStats();renderWeeks();
+  if(db){
+    const body={t:{...dd}};
+    chain[key]=(chain[key]||Promise.resolve()).then(()=>db.doc('done/'+key).set(body)).catch(()=>setStatus('Couldn\u2019t save to your account just now. This tick is kept in this browser.'));
+  }
+});
+$('exam').value=exam;
+$('exam').addEventListener('change',e=>{
+  const v=e.target.value;
+  exam=okDate(v)?v:'';
+  saveLocal();renderDay();renderStats();
+  if(db)db.doc('settings/exam').set({date:exam}).catch(()=>setStatus('Couldn\u2019t save the exam date to your account just now.'));
+});
+
+renderAll();
+if(hot&&hot.ready)hot.ready(d=>{if(d&&okDate(d.v)){view=parse(d.v);renderDay();renderStats()}});
+
+(async()=>{
+  try{db=window.claude&&window.claude.use?await window.claude.use('db'):null}catch(e){db=null}
+  if(!db){setStatus('Progress is saved in this browser.');return}
+  setStatus('Connecting to your saved progress…');
+  const timer=setTimeout(()=>setStatus('Saved progress can\u2019t be reached yet. Ticks are kept in this browser for now.'),10000);
+  db.collection('done').onSnapshot(s=>{
+    for(const x of s.docs){const v=x.data();if(v&&v.t&&typeof v.t==='object'&&okDate(x.id))done[x.id]={...v.t}}
+    if(!s.metadata.fromCache){clearTimeout(timer);setStatus('Progress is saved to your account, so it shows on every device.')}
+    saveLocal();syncChecks();renderStats();renderWeeks();
+  },()=>{clearTimeout(timer);db=null;setStatus('Progress is saved in this browser.')});
+  db.doc('settings/exam').onSnapshot(s=>{
+    if(!s.exists)return;const v=s.data();
+    if(v&&typeof v.date==='string'&&(v.date===''||okDate(v.date))&&v.date!==exam){exam=v.date;$('exam').value=exam;saveLocal();renderDay();renderStats()}
+  },()=>{});
+})();
+}
+</script>
+</body>
+</html>
